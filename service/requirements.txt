@@ -1,0 +1,4 @@
+# runtime deps for the audit stub; install with:
+#   cd service && ./setup.sh
+requests>=2.31.0
+click>=8.1.0
